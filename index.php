@@ -2,7 +2,7 @@
 $version  = 'v2';
 $accent   = '#00b4a0';
 $headline = 'Book your day on the water, now with slip reservations';
-$env      = getenv('ENVIRONMENT_NAME') ?: 'Production';
+$env      = ($_SERVER['ENVIRONMENT_NAME'] ?? getenv('ENVIRONMENT_NAME')) ?: 'Production';
 ?>
 <!DOCTYPE html>
 <html lang="en">
