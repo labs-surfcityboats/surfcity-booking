@@ -1,7 +1,7 @@
 <?php
-$version  = 'v1';
-$accent   = '#248ed0';
-$headline = 'Book your day on the water';
+$version  = 'v2';
+$accent   = '#00b4a0';
+$headline = 'Book your day on the water, now with slip reservations';
 $env      = getenv('ENVIRONMENT_NAME') ?: 'Production';
 ?>
 <!DOCTYPE html>
